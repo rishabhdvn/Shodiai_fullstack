@@ -1,0 +1,13 @@
+# deps
+node_modules/
+**/node_modules/
+
+# next/webpack output
+.next/
+out/
+dist/
+build/
+
+# misc
+.env*
+*.log
